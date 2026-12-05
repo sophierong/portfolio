@@ -117,18 +117,20 @@ const StaggerItem = ({
       controls.start({
         opacity: 1,
         y: 0,
-        transition: { duration, ease: "easeOut" },
+        transition: {
+          duration: 2,
+          ease: [0.22, 1, 0.36, 1],
+        },
       });
     });
   }, [id, duration, registerItem, controls]);
 
   return (
     <motion.div
-      initial={{ opacity: 0, y: yOffset }}
+      initial={{ opacity: 0 }} // Change opacity only, no y transform
       animate={controls}
       onViewportEnter={() => onEnter(id)}
       viewport={{ once: true, amount: "some" }}
-      style={{ willChange: "transform, opacity" }}
     >
       {children}
     </motion.div>

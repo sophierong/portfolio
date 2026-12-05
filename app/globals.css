@@ -49,14 +49,14 @@
   --color-accent-white: #e0e2db;
   --color-background-footer: #313131;
 
-  --color-accent-base: #fac5eb;
-  --color-accent-text: #d31a9b;
-  --color-accent-text-hover: #f97ad3;
+  --color-accent-base: #fac5da;
+  --color-accent-text: #d31a5e;
+  --color-accent-text-hover: #f97ab1;
 
   /* --color-accent-pink: #f9929b; */
-  --color-accent-base-dark: #4f2141;
-  --color-accent-text-dark: #e699cf;
-  --color-accent-text-dark-hover: #e54db8;
+  --color-accent-base-dark: #4f2134;
+  --color-accent-text-dark: #f19cbb;
+  --color-accent-text-dark-hover: #e54d87;
 
   @keyframes moveHorizontal {
     0% {
